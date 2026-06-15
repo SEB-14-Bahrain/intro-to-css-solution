@@ -1,0 +1,73 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+}
+
+h1 {
+    color: #ff0000 ;
+    text-align: center;
+    border-width: 3px;
+    border-color: blue;
+    border-style: solid;
+}
+
+p {
+    color:chartreuse;
+    text-align:right;
+    padding-bottom: 10px;
+    padding-left:2px;
+    padding-right: 30px;
+    padding-top: 4px;
+    border: 3px dashed red;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 200;
+    font-style: italic;
+    text-align: center;
+    color: yellow;
+}
+
+ul {
+    margin: 0px;
+}
+
+div {
+    color: blue;
+}
+
+#about {
+    font-style: italic;
+    color: hotpink;
+}
+
+.important {
+    color: yellow;
+    font-weight: bold;
+    font-style:normal;
+}
+
+.super-cool {
+    border: 2px solid pink;
+    color: green;
+}
+
+footer p {
+    border: 0px;
+    color: black;
+    font-size: x-small;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+
+/* button {
+    margin: 200px;
+} */
+
+/* this is a comment */
